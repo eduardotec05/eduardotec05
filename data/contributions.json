@@ -1,17 +1,17 @@
 {
   "username": "eduardotec05",
-  "generated_at": "2026-12-26T12:56:28Z",
+  "generated_at": "2026-12-27T13:08:21Z",
   "range": {
-    "start": "2025-12-21",
-    "end": "2026-12-26"
+    "start": "2025-12-28",
+    "end": "2026-12-27"
   },
-  "total_contributions": 1329,
-  "active_days": 175,
+  "total_contributions": 1323,
+  "active_days": 173,
   "avg_per_active_day": 7.6,
   "current_streak": {
-    "length": 11,
+    "length": 12,
     "start": "2026-12-15",
-    "end": "2026-12-25"
+    "end": "2026-12-26"
   },
   "longest_streak": {
     "length": 26,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 13
+      "total": 6
     },
     {
       "month": "2026-01",
@@ -73,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 26
+      "total": 27
     }
   ],
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-12-27",
-      "count": 1,
-      "level": 1
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-12-26",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0
     }
